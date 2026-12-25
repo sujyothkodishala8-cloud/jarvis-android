@@ -1,0 +1,8 @@
+{
+  "appId": "com.sujyoth.jarvis",
+  "appName": "J.A.R.V.I.S",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

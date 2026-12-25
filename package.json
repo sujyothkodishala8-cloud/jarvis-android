@@ -1,0 +1,19 @@
+{
+  "name": "jarvis-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "J.A.R.V.I.S - local-first personal command centre (voice orb, Gemini AI chat, agenda, weather, tasks, customisable shortcuts)",
+  "scripts": {
+    "sync": "node scripts/sync-web.cjs",
+    "android:sync": "npm run sync && npx cap sync android",
+    "android:open": "npx cap open android",
+    "android:build": "npm run sync && cd android && gradlew.bat assembleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/core": "^9.1.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.1"
+  }
+}
