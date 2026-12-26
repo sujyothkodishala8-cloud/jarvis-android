@@ -1,4 +1,4 @@
-﻿# J.A.R.V.I.S — Android app
+# J.A.R.V.I.S — Android app
 
 Native Android (APK) build of the **J.A.R.V.I.S** personal command-centre dashboard:
 cyan/teal HUD, arc-reactor icon, voice orb, Gemini AI chat (ready out of the box),
@@ -6,7 +6,7 @@ agenda, tasks, weather, quick links and fully customisable shortcuts.
 
 - **Web version:** <https://sujyothkodishala8-cloud.github.io/jarvis/>
 - **Web source:** <https://github.com/sujyothkodishala8-cloud/jarvis>
-- **APK download:** see the [Releases](../../releases) page (`jarvis-v1.0.apk`)
+- **APK download:** see the [Releases](../../releases) page (`jarvis-v1.1.apk`)
 
 ## What's inside
 
@@ -18,7 +18,7 @@ The app is fully **offline-capable**: all files are bundled in the APK, so the H
 
 ## Install on a phone
 
-1. Download `jarvis-v1.0.apk` from **Releases**.
+1. Download `jarvis-v1.1.apk` from **Releases**.
 2. On the phone, allow "Install unknown apps" for the browser/file manager.
 3. Open the APK and install. First launch shows the same optional name/city setup as the web version (or **Skip for now**).
 
